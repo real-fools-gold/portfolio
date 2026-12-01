@@ -431,9 +431,23 @@ h2 em {
   padding-top: 16px;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 28px 24px;
   font: 10px var(--mono);
   text-transform: uppercase;
+}
+.method p {
+  margin: 7px 0 0;
+  color: #52525b;
+  font: 400 12px/1.55 var(--mono);
+  text-transform: none;
+  letter-spacing: 0;
+}
+.methods-note {
+  margin: 28px 0 0;
+  color: #27272a;
+  font: 11px/1.6 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 .contact {
   background:
@@ -567,6 +581,7 @@ footer div a:hover {
   }
   .methods {
     margin-top: 70px;
+    grid-template-columns: 1fr;
   }
   .contact {
     padding: 120px 5vw 30px;
