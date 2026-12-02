@@ -7,407 +7,263 @@
       name="description"
       content="Michael Leask — motion designer and visual storyteller based in Rotterdam."
     />
-    <link rel="canonical" href="https://michaelleask.com/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://michaelleask.com/" />
-    <meta property="og:title" content="Michael Leask — Motion & Film" />
-    <meta
-      property="og:description"
-      content="Michael Leask — motion designer and visual storyteller based in Rotterdam."
-    />
-    <meta property="og:image" content="https://michaelleask.com/assets/thumbs/beyond-the-boost-thumb.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Michael Leask — Motion & Film" />
-    <meta
-      name="twitter:description"
-      content="Michael Leask — motion designer and visual storyteller based in Rotterdam."
-    />
-    <meta name="twitter:image" content="https://michaelleask.com/assets/thumbs/beyond-the-boost-thumb.jpg" />
+    <title>Michael Leask — Motion Designer</title>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <title>Michael Leask — Motion & Film</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="noise" aria-hidden="true"></div>
-    <main>
-      <nav class="nav" aria-label="Main navigation">
-        <a class="wordmark" href="#top" aria-label="Michael Leask home"
-          >ML<span>®</span></a
-        >
-        <div class="nav-links">
-          <a href="#work">Work</a><a href="#approach">Approach</a>
-        </div>
-        <a class="nav-contact" href="#contact"
-          >Start a project <span>↗</span></a
-        >
+    <header class="top">
+      <a class="wordmark" href="index.html" aria-label="Michael Leask home"
+        >ML<span>®</span></a
+      >
+      <nav class="top-nav" aria-label="Page navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
       </nav>
-      <section class="hero" id="top">
-        <p class="location">
-          Rotterdam, Netherlands <i></i> Available worldwide
-          <p>
-            A motion designer, editor and visual storyteller making films with
-            an afterimage.
-          </p>
-          <a class="solid-button" href="#work"
-            >View selected work <span>↘</span></a
-          >
-        </div>
-        <a
-          class="hero-image showreel-thumbnail image-reveal"
-          href="https://vimeo.com/551444220"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Watch Michael Leask showreel on Vimeo"
-          ><iframe
-            class="showreel-video"
-            src="https://player.vimeo.com/video/551444220?autoplay=1&mute=1&loop=1&playsinline=1&background=1&controls=0"
-            title="Michael Leask showreel"
-            tabindex="-1"
-            aria-hidden="true"
-            allow="autoplay; encrypted-media"
-            allowfullscreen
-            frameborder="0"
-          ></iframe
-          ><strong>MOTION</strong><strong>/ FILM</strong>
-          <figcaption>Selected showreel <b>Watch ↗</b></figcaption></a
-        >
+      <p class="role">Motion designer / Editor — Rotterdam, NL</p>
+      <a class="top-email" href="mailto:motion@michaelleask.com"
+        >motion@michaelleask.com</a
+      >
+    </header>
+
+    <main>
+      <section class="reel" aria-label="Showreel">
+        <iframe
+          class="reel-video"
+          src="https://player.vimeo.com/video/551444220?autoplay=1&mute=1&loop=1&playsinline=1&background=1&controls=0"
+          title="Michael Leask showreel"
+          allow="autoplay; fullscreen; encrypted-media"
+          allowfullscreen
+        ></iframe>
       </section>
+
+      <section class="intro">
+        <h1>Selected<br /><span class="grad">work.</span></h1>
+      </section>
+
+      <section class="grid" id="work" aria-label="Work index">
+        <a
+          class="tile"
+          href="https://vimeo.com/1221162038"
+          data-vimeo="1221162038"
+        >
+          <img
+            src="assets/thumbs/beyond-the-boost-thumb.jpg"
+            alt="Beyond the Boost"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">Beyond the Boost</span>
+            <span class="tile-role">Editor</span>
+            <span class="tile-meta">Product launch · 2025 · Givaudan</span>
+          </span>
+        </a>
+        <a
+          class="tile"
+          href="https://vimeo.com/1221161837"
+          data-vimeo="1221161837"
+        >
+          <img
+            src="assets/thumbs/flavourvision-thumb.jpg"
+            alt="FlavourVision"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">FlavourVision</span>
+            <span class="tile-role">Editor</span>
+            <span class="tile-meta">Product launch · 2024 · Givaudan</span>
+          </span>
+        </a>
+        <a
+          class="tile"
+          href="https://vimeo.com/1221161835"
+          data-vimeo="1221161835"
+        >
+          <img
+            src="assets/thumbs/cuisine-passport-thumb.jpg"
+            alt="Cuisine Passport"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">Cuisine Passport</span>
+            <span class="tile-role">Video lead  &amp; Editor</span>
+            <span class="tile-meta">Promo · 2025 · Givaudan</span>
+          </span>
+        </a>
+        <a
+          class="tile"
+          href="https://vimeo.com/611650946"
+          data-vimeo="611650946"
+        >
+          <img
+            src="assets/thumbs/investic-founder-farewell.png"
+            alt="Founder Farewell"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">Founder Farewell</span>
+            <span class="tile-role">Animation</span>
+            <span class="tile-meta">Internal · 2019 · Investec</span>
+          </span>
+        </a>
+                <a
+          class="tile"
+          href="https://vimeo.com/551446858"
+          data-vimeo="551446858"
+        >
+          <img
+            src="assets/thumbs/prescient-thumb.png"
+            alt="Prescient"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">Prescient</span>
+            <span class="tile-role">Animator</span>
+            <span class="tile-meta">Brand animation · 2019 · Prescient</span>
+          </span>
+        </a>
+        <a
+          class="tile"
+          href="https://vimeo.com/1107054880"
+          data-vimeo="1107054880"
+        >
+          <img
+            src="assets/thumbs/your-flag-will-forever-fly.jpg"
+            alt="Your Flag Will Fly Forever"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">Your Flag Will Fly Forever</span>
+            <span class="tile-role">Direction, edit &amp; post</span>
+            <span class="tile-meta">Short film · 2025 · Independent</span>
+          </span>
+        </a>
+        <a
+          class="tile"
+          href="https://vimeo.com/1221162229"
+          data-vimeo="1221162229"
+        >
+          <img
+            src="assets/thumbs/givaudan-mouthfeel-odyssey-thumb.jpg"
+            alt="Mouthfeel Odyssey"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">Mouthfeel Odyssey</span>
+            <span class="tile-role">Director</span>
+            <span class="tile-meta">Promo · 2024 · Givaudan</span>
+          </span>
+        </a>
+        <a
+          class="tile"
+          href="https://vimeo.com/611664464"
+          data-vimeo="611664464"
+        >
+          <img
+            src="assets/thumbs/arasa-bodily-integrity-and-autonomy-thumb.jpg"
+            alt="Bodily Integrity &amp; Autonomy"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">Bodily Integrity &amp; Autonomy</span>
+            <span class="tile-role">Director &amp; producer</span>
+            <span class="tile-meta">Explainer · 2021 · ARASA</span>
+          </span>
+        </a>
+        <a
+          class="tile"
+          href="https://vimeo.com/611662954"
+          data-vimeo="611662954"
+        >
+          <img
+            src="assets/thumbs/pearson-tv-commercial-thumb.jpg"
+            alt="Pearson"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">New World</span>
+            <span class="tile-role">Animator</span>
+            <span class="tile-meta">TV commercial · 2018 · Pearson</span>
+          </span>
+        </a>
+        <a
+          class="tile"
+          href="https://vimeo.com/560091827"
+          data-vimeo="560091827"
+        >
+          <img
+            src="assets/thumbs/up-in-the-air-thumb.jpg"
+            alt="Up in the Air"
+            loading="lazy"
+          />
+          <span class="tile-overlay">
+            <span class="tile-title">Up in the Air</span>
+            <span class="tile-role">Animation</span>
+            <span class="tile-meta">Animation · 2021 · Class project</span>
+          </span>
+        </a>
+      </section>
+
       <section class="marquee" aria-label="Services">
         <div>
           <span class="marquee-group"
             >Motion design <b>✦</b> Branded video assets <b>✦</b> Animation
             <b>✦</b> Film editing <b>✦</b> Art direction <b>✦</b>
             Post-production <b>✦</b></span
+          ><span class="marquee-group" aria-hidden="true"
+            >Motion design <b>✦</b> Branded video assets <b>✦</b> Animation
+            <b>✦</b> Film editing <b>✦</b> Art direction <b>✦</b>
+            Post-production <b>✦</b></span
           >
         </div>
       </section>
-      <section class="clients" aria-label="Brands">
-        <p class="eyebrow">Brands</p>
-        <div>
-          <span>Givaudan</span><span>Investec</span><span>Pearson</span
-          ><span>ARASA</span><span>Prescient</span><span>Rotterzwam</span>
-        </div>
-      </section>
-      <section class="work" id="work">
-        <div class="section-heading">
-          <p class="eyebrow">A selection of moving stories</p>
-          <h2>Work that stays<br /><em>in motion.</em></h2>
-        </div>
-        <div class="work-grid">
-          <a
-            class="project"
-            href="https://vimeo.com/1221162038"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/beyond-the-boost-thumb.jpg"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/1221162038.jpg';
-                "
-                alt="Thumbnail for Beyond the Boost"
-              /><span class="project-word small dark"
-                >Beyond<br />the boost</span
-              >
-            </div>
-            <div class="project-info">
-              <span>Product Launch, 2025</span
-              ><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Editor <b>·</b> Givaudan</p>
-            </div>
-            <p class="project-case">
-              Editor on Givaudan’s 2025 product launch film. Shaping the story
-              and pacing from first assembly to final delivery, and building a
-              rhythm that carries the reveal instead of rushing it.
-            </p></a
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/1221161837"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/flavourvision-thumb.jpg"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/1221161837.jpg';
-                "
-                alt="Thumbnail for FlavourVision"
-              /><span class="project-word small">FlavourVision</span>
-            </div>
-            <div class="project-info">
-              <span>Product Launch, 2024</span
-              ><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Editor <b>·</b> Givaudan</p>
-            </div></a
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/611650946"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/investic-founder-farewell.png"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/611650946.jpg';
-                "
-                alt="Thumbnail for Founders Farewell"
-              /><span class="project-word small dark"
-                >Founder<br />Farewell</span
-              >
-            </div>
-            <div class="project-info">
-              <span>Internal, 2019</span><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Edit &amp; finishing <b>·</b> Investec</p>
-            </div>
-            <p class="project-case">
-              A farewell film for Investec, cut and finished to balance warmth
-              with polish. An internal tribute treated with the same care as a
-              broadcast spot.
-            </p></a
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/1221161835"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/cuisine-passport-thumb.jpg"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/1221161835.jpg';
-                "
-                alt="Thumbnail for Cuisine Passport: Latin America"
-              /><span class="project-word small">Cuisine<br />passport</span>
-            </div>
-            <div class="project-info">
-              <span>Promo, 2025</span><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">
-                Editor <b>·</b> Givaudan
-              </p>
-            </div>
-            <p class="project-case">
-              Promo for Givaudan’s Cuisine Passport: Latin America. Editing and
-              producing the teaser for a six-part series of short videos about
-              new offerings, each guided by a local expert for authenticity. A
-              flavour-led, nostalgic tribute to an appetite-first cut that moves
-              as vividly as the food it celebrates.
-            </p></a
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/1107054880?fl=ip&amp;fe=ec"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/your-flag-will-forever-fly.jpg"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/1107054880.jpg';
-                "
-                alt="Thumbnail for Your Flag Will Fly Forever"
-              /><span class="project-word small dark"
-                >Your flag will<br />fly forever
-              </span>
-            </div>
-            <div class="project-info">
-              <span>Short film, 2025</span
-              ><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Direction, edit &amp; post</p>
-            </div>
-            <p class="project-case">
-              A personal short film, co-directed with Sharon Vreeburg, edited
-              and post-produced. Selected as a contribution to “TO GAZA, WITH
-              LOVE: A global anijam”, an initiative of Joanna Quinn / AC4Pal,
-              inspired by the stop-motion workshops of Haneen Koraz in Gaza.
-            </p></a
-          
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/611662954"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/pearson-tv-commercial-thumb.jpg"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/611662954.jpg';
-                "
-                alt="Thumbnail for Pearson TV Commercial"
-              /><span class="project-word small dark">Pearson</span>
-            </div>
-            <div class="project-info">
-              <span> class="project-word small dark" 
-                TV commercial, 2018</span
-              ><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Animator & Editor <b>·</b> Pearson</p>
-            </div></a
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/551446858"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/prescient-thumb.png"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/551446858.jpg';
-                "
-                alt="Thumbnail for Prescient Brand Value Animation"
-              /><span class="project-word small">Prescient</span>
-            </div>
-            <div class="project-info">
-              <span>Brand value animation, 2019</span
-              ><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Animator <b>·</b> Prescient / Switch</p>
-            </div></a
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/1221162229"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/givaudan-mouthfeel-odyssey-thumb.jpg"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/1221162229.jpg';
-                "
-                alt="Thumbnail for Givaudan Mouthfeel Odyssey"
-              /><span class="project-word small dark">Mouthfeel<br />odyssey</span>
-            </div>
-            <div class="project-info">
-              <span>Promo, 2024</span><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Director <b>·</b> Givaudan</p>
-            </div></a
 
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/611664464"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/arasa-bodily-integrity-and-autonomy-thumb.jpg"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/611664464.jpg';
-                "
-                alt="Thumbnail for Bodily Integrity and Autonomy"
-              /><span class="project-word small dark">Bodily Integrity <br />and Autonomy</span>
-            </div>
-            <div class="project-info">
-              <span>explainer, 2021</span
-              ><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Director &amp; producer <b>·</b> ARASA</p>
-            </div></a
-          >
-          <a
-            class="project"
-            href="https://vimeo.com/560091827"
-            target="_blank"
-            rel="noopener noreferrer"
-            ><div class="project-media">
-              <img loading="lazy" decoding="async"
-                src="assets/thumbs/up-in-the-air-thumb.jpg"
-                onerror="
-                  this.onerror = null;
-                  this.src = 'https://vumbnail.com/560091827.jpg';
-                "
-                alt="Thumbnail for Up In The Air"
-              /><span class="project-word small dark">Up in<br />the air</span>
-            </div>
-            <div class="project-info">
-              <span>Class project, 2021</span
-              ><strong>Watch project <b>↗</b></strong>
-              <p class="project-note">Animation <b>·</b> class project</p>
-            </div></a
-          >
-                  
-          
-        </div>
-      </section>
-      <section class="statement" id="approach">
-        <div class="statement-pin">
-          <p class="eyebrow">A considered process</p>
-          <h2>Made for the<br /><em>way it feels.</em></h2>
-        </div>
-        <div class="statement-copy">
-          <p class="scrub-copy">
-            I shape rhythm, atmosphere and point of view into work that speaks
-            before it explains. From a first rough thought to the last precisely
-            placed frame, every decision is there to make people look twice.
-          </p>
-          <div class="methods">
-            <div class="method">
-              <span>Motion design</span>
-              <p>Brand animations, explainers and campaign visuals</p>
-            </div>
-            <div class="method">
-              <span>Branded video assets</span>
-              <p>Logo animations, intros &amp; outros, lower thirds and titles</p>
-            </div>
-            <div class="method">
-              <span>Animation</span>
-              <p>2D &amp; 3D character and object animation</p>
-            </div>
-            <div class="method">
-              <span>Film editing</span>
-              <p>Story-led edits for launch films, promos and short docs</p>
-            </div>
-            <div class="method">
-              <span>Art direction</span>
-              <p>Visual concepts, style frames and look development</p>
-            </div>
+      <section class="about" id="about" aria-label="About me">
+        <p class="eyebrow">About me</p>
+        <div class="about-grid">
+          <h2>
+            Motion design with an eye on the <span class="grad">feeling</span>
+            a frame leaves behind.
+          </h2>
+          <div class="about-copy">
+            <p>
+              I'm Michael Leask, a motion designer and editor based in
+              Rotterdam but orginally from South Africa. I value creative solutions with a particular
+              interest in abstract and conceptual thinking. 
+              A keen desire to be involved in the areas of both production and post-production.
+              I can also talk endlessly about, sci-fi, cooking and genral nerdium.
+            </p>
+            <p>
+              I work across the whole pipeline, from concept and design to
+              animation and final edit. The projects I chase are the ones
+              where sound, rhythm and image click together.
+            </p>
+            <ul class="about-facts">
+              <li><span>Based</span>Rotterdam, NL</li>
+              <li><span>Focus</span>Motion design, animation, edit</li>
+              <li><span>Status</span>Open for freelance &amp; studio projects</li>
+            </ul>
           </div>
-          <p class="methods-note">
-            From first concept to final delivery or plug into any stage of
-            your production.
-          </p>
         </div>
       </section>
-      <section class="contact" id="contact">
-        <p class="eyebrow">Let’s make something move</p>
-        <h2>Have a story<br />worth <em>feeling?</em></h2>
-        <a class="contact-email" href="mailto:motion@michaelleask.com"
-          >motion@michaelleask.com <span>↗</span></a
+
+      <section class="outro" id="contact">
+        <p class="eyebrow">Have a story worth feeling?</p>
+        <a class="outro-email" href="mailto:motion@michaelleask.com"
+          >motion@michaelleask.com <b>↗</b></a
         >
-        <footer>
-          <a class="wordmark" href="#top">ML<span>®</span></a>
-          <p>Freelance motion designer<br />and editor in Rotterdam.</p>
-          <div>
-            <a href="#work">Work</a><a href="#approach">Approach</a
-            ><a
-              href="https://vimeo.com/michaelleask"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Vimeo</a
-            ><a href="mailto:motion@michaelleask.com">Email</a>
-          </div>
-          <p>© 2026 Michael Leask</p>
-        </footer>
+        <p class="outro-note">
+          <a href="old-index.html">← Back to the old site</a>
+        </p>
       </section>
     </main>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
     <script src="script.js"></script>
   </body>
 </html>
