@@ -118,7 +118,7 @@ body::after {
   overflow: hidden;
   padding: 18px 0;
   white-space: nowrap;
-  margin-bottom: 7vw;
+  margin-top: 7vw;
 }
 .marquee div {
   display: flex;
@@ -149,6 +149,7 @@ body::after {
 .reel-video {
   display: block;
   width: min(880px, 100%);
+  margin: 0 auto;
   aspect-ratio: 16 / 9;
   border: 0;
   border-radius: 16px;
@@ -282,7 +283,7 @@ body::after {
 
 .about {
   margin: 0 4.5vw;
-  padding: 9vw 0 2vw;
+  padding: 4vw 0 2vw;
 }
 .about-grid {
   display: grid;
