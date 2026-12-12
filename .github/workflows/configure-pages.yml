@@ -1,0 +1,48 @@
+name: Configure GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/configure-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  administration: write
+  pages: write
+
+jobs:
+  configure:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enable Pages with custom domain (idempotent)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          status=$(curl -sS -o /tmp/out.json -w "%{http_code}" -X POST \
+            -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPO/pages" \
+            -d '{"build_type":"legacy","source":{"branch":"main","path":"/"},"cname":"michaelleask.com"}')
+          echo "POST /pages -> $status"
+          cat /tmp/out.json; echo
+          if [ "$status" != "201" ] && [ "$status" != "409" ]; then
+            echo "::error::Unexpected response enabling Pages"
+            exit 1
+          fi
+
+      - name: Enforce HTTPS (best effort, retries possible via workflow_dispatch)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          sleep 20
+          status=$(curl -sS -o /tmp/put.json -w "%{http_code}" -X PUT \
+            -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$REPO/pages" \
+            -d '{"https_enforced":true}')
+          echo "PUT /pages -> $status"
+          cat /tmp/put.json || true
