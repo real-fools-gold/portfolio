@@ -1,0 +1,40 @@
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for API token
+        id: token
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::CLOUDFLARE_API_TOKEN secret is not set. Add it under Settings > Secrets and variables > Actions, then re-run this workflow."
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout
+        if: steps.token.outputs.configured == 'true'
+        uses: actions/checkout@v4
+
+      - name: Ensure Pages project exists
+        if: steps.token.outputs.configured == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 0319e8748d85d6afbd45635b414a53bf
+        run: npx --yes wrangler@latest pages project create michaelleask --production-branch=main || true
+
+      - name: Deploy to Cloudflare Pages
+        if: steps.token.outputs.configured == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 0319e8748d85d6afbd45635b414a53bf
+        run: npx --yes wrangler@latest pages deploy . --project-name=michaelleask --branch=main --commit-dirty=true
