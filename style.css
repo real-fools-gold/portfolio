@@ -328,6 +328,38 @@ body::after {
   color: var(--muted);
 }
 
+.testimonials {
+  margin: 0 4.5vw;
+  padding: 4vw 0 2vw;
+}
+.quote-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-top: 34px;
+}
+.quote {
+  margin: 0;
+}
+.quote blockquote {
+  margin: 0;
+  font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+.quote figcaption {
+  margin-top: 16px;
+  font: 11px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+.quote figcaption span {
+  color: var(--accent);
+  margin-left: 8px;
+}
+
 .outro {
   padding: 10vw 4.5vw 40px;
 }
@@ -373,6 +405,10 @@ body::after {
     grid-template-columns: 1fr;
   }
   .about-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .quote-grid {
     grid-template-columns: 1fr;
     gap: 28px;
   }
